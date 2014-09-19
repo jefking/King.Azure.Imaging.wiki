@@ -1,5 +1,3 @@
-# BETA
-
 Scalable image uploading and processing for Azure
 + Upload images to blob storage
 + Queue images for background processing
