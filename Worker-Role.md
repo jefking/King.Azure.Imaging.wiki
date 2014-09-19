@@ -1,3 +1,5 @@
+The preferred way to process images in the background is to run the Image Task Factory on a Worker Role. This will ensure that your web server is strictly processing web requests and not the heavy lifting of image processing.
+
 ```
 public class WorkerRole : RoleEntryPoint
 {
