@@ -38,7 +38,7 @@ public class WorkerRole : RoleEntryPoint
     }
 }
 ```
-## Global.asax
+## [Global.asax](https://github.com/jefking/King.Azure.Imaging/wiki/Global.asax)
 ```
 public class MvcApplication : System.Web.HttpApplication
 {
