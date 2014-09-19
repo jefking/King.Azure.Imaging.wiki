@@ -1,3 +1,5 @@
+To get started quickly you can bootstrap the background tasks within your web site.
+
 ```
 public class MvcApplication : System.Web.HttpApplication
 {
