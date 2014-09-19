@@ -16,3 +16,25 @@ public class ImageController : King.Azure.Imaging.ImageApiController
 ## Worker Role
 
 ## Global.asax
+```
+public class MvcApplication : System.Web.HttpApplication
+{
+    private readonly RoleTaskManager manager = new RoleTaskManager(new ImageTaskFactory("UseDevelopmentStorage=true;"));
+
+    protected void Application_Start()
+    {
+        AreaRegistration.RegisterAllAreas();
+        GlobalConfiguration.Configure(WebApiConfig.Register);
+        FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);
+        RouteConfig.RegisterRoutes(RouteTable.Routes);
+        BundleConfig.RegisterBundles(BundleTable.Bundles);
+
+        this.manager.OnStart();
+        this.manager.Run();
+    }
+    protected void Application_End()
+    {
+        this.manager.OnStop();
+    }
+}
+```
