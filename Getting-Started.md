@@ -8,7 +8,6 @@ public class ImageController : King.Azure.Imaging.ImageApiController
     public ImageController()
         : base("UseDevelopmentStorage=true;")
     {
-
     }
 }
 ```
@@ -47,11 +46,7 @@ public class MvcApplication : System.Web.HttpApplication
 
     protected void Application_Start()
     {
-        AreaRegistration.RegisterAllAreas();
-        GlobalConfiguration.Configure(WebApiConfig.Register);
-        FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);
-        RouteConfig.RegisterRoutes(RouteTable.Routes);
-        BundleConfig.RegisterBundles(BundleTable.Bundles);
+        //Regular application start-up
 
         this.manager.OnStart();
         this.manager.Run();
