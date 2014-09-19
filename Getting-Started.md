@@ -8,21 +8,4 @@ The WebAPI Controller allows you to quickly and easily put up an image ingestion
 To enable reliable scalability much of the processing is done on background threads. In Azure it is best to have a dedicated VM to process these types of tasks. This type of VM is called a worker role; for the imaging tasks I have utilized the [King.Service](https://github.com/jefking/King.Azure.BackgroundWorker) framework, which simplifies the running of such tasks.
 
 ## [Global.asax](https://github.com/jefking/King.Azure.Imaging/wiki/Global.asax)
-```
-public class MvcApplication : System.Web.HttpApplication
-{
-    private RoleTaskManager manager = new RoleTaskManager(new ImageTaskFactory("UseDevelopmentStorage=true;"));
-
-    protected void Application_Start()
-    {
-        //Regular application start-up
-
-        this.manager.OnStart();
-        this.manager.Run();
-    }
-    protected void Application_End()
-    {
-        this.manager.OnStop();
-    }
-}
-```
+You are able to forgo the Worker Role and run everything within your Web Site (or Web Role) if you are not ready to add more servers.
