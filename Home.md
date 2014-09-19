@@ -7,6 +7,7 @@ Scalable image uploading and processing for Azure
 + Dynamically resize images
 + Azure CDN images
 + Scalable architecture
++ [Example Project](https://github.com/jefking/King.Azure.Imaging/tree/master/King.Azure.Imaging.Mvc)
 
 ## NuGet
 [Add via NuGet](https://www.nuget.org/packages/King.Azure.Imaging)
