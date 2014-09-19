@@ -2,7 +2,7 @@
 Check out the demo MVC/Web API project to help you get started!
 
 ### [WebAPI Controller](https://github.com/jefking/King.Azure.Imaging/wiki/WebAPI-Controller)
-The WebAPI Controller allows you to quickly and easily put up an image ingestion API which can be called from JavaScript or Forms.
+The WebAPI Controller allows you to quickly and easily put up an image ingestion API which can be called from JavaScript or Web Forms; as well as calling and re-sizing images dynamically.
 
 ### [Worker Role](https://github.com/jefking/King.Azure.Imaging/wiki/Worker-Role)
 To enable reliable scalability much of the processing is done on background threads. In Azure it is best to have a dedicated VM to process these types of tasks. This type of VM is called a worker role; for the imaging tasks I have utilized the [King.Service](https://github.com/jefking/King.Azure.BackgroundWorker) framework, which simplifies the running of such tasks.
