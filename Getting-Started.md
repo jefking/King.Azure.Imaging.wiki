@@ -1,15 +1,14 @@
 ### [Demo](https://github.com/jefking/King.Azure.Imaging/tree/master/King.Azure.Imaging.Mvc)
 Check out the demo MVC/Web API project to help you get started!
 
-## Controller
+## WebAPI Controller
 ``
-
-    public class ImageController : King.Azure.Imaging.ImageApiController
+public class ImageController : King.Azure.Imaging.ImageApiController
+{
+    public ImageController()
+        : base("UseDevelopmentStorage=true;")
     {
-        public ImageController()
-            : base("")
-        {
 
-        }
     }
+}
 ``
