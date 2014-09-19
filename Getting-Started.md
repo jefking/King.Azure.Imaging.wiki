@@ -12,7 +12,7 @@ public class ImageController : King.Azure.Imaging.ImageApiController
 }
 ```
 
-## Worker Role
+## (Worker Role)[https://github.com/jefking/King.Azure.Imaging/wiki/Worker-Role]
 ```
 public class WorkerRole : RoleEntryPoint
 {
