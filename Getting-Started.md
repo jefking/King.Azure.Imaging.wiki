@@ -12,3 +12,7 @@ public class ImageController : King.Azure.Imaging.ImageApiController
     }
 }
 ```
+
+## Worker Role
+
+## Global.asax
