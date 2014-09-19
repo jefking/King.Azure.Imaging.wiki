@@ -2,42 +2,11 @@
 Check out the demo MVC/Web API project to help you get started!
 
 ## [WebAPI Controller](https://github.com/jefking/King.Azure.Imaging/wiki/WebAPI-Controller)
-```
-public class ImageController : King.Azure.Imaging.ImageApiController
-{
-    public ImageController()
-        : base("UseDevelopmentStorage=true;")
-    {
-    }
-}
-```
+The WebAPI Controller allows you to quickly and easily put up an image ingestion API which can be called from JavaScript or Forms.
 
 ## [Worker Role](https://github.com/jefking/King.Azure.Imaging/wiki/Worker-Role)
-```
-public class WorkerRole : RoleEntryPoint
-{
-    private RoleTaskManager manager = new RoleTaskManager(new ImageTaskFactory("UseDevelopmentStorage=true;"));
+To enable reliable scalability much of the processing is done on background threads. In Azure it is best to have a dedicated VM to process these types of tasks. This type of VM is called a worker role; for the imaging tasks I have utilized the [King.Service](https://github.com/jefking/King.Azure.BackgroundWorker) framework, which simplifies the running of such tasks.
 
-    public override void Run()
-    {
-        this.manager.Run();
-
-        base.Run();
-    }
-
-    public override bool OnStart()
-    {
-        return this.manager.OnStart();
-    }
-
-    public override void OnStop()
-    {
-        this.manager.OnStop();
-
-        base.OnStop();
-    }
-}
-```
 ## [Global.asax](https://github.com/jefking/King.Azure.Imaging/wiki/Global.asax)
 ```
 public class MvcApplication : System.Web.HttpApplication
