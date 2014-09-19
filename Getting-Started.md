@@ -19,7 +19,7 @@ public class ImageController : King.Azure.Imaging.ImageApiController
 ```
 public class MvcApplication : System.Web.HttpApplication
 {
-    private readonly RoleTaskManager manager = new RoleTaskManager(new ImageTaskFactory("UseDevelopmentStorage=true;"));
+    private RoleTaskManager manager = new RoleTaskManager(new ImageTaskFactory("UseDevelopmentStorage=true;"));
 
     protected void Application_Start()
     {
