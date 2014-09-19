@@ -3,6 +3,7 @@ Check out the demo MVC/Web API project to help you get started!
 
 ## WebAPI Controller
 ``
+
 public class ImageController : King.Azure.Imaging.ImageApiController
 {
     public ImageController()
