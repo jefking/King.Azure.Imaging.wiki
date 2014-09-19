@@ -1,7 +1,7 @@
 + Post
 + Get?file="file name"
 + Get?file=*&width=*&height=*&format=*&quality=*&cache=*
--- file (Required): File Name
+++ file (Required): File Name
 -- width (Required): Image Width
 -- height: Image Height (default dynamic)
 -- format: Image format (default Jpeg); Bitmap, Gif, Jpeg, Png, Tiff
