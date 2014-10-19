@@ -9,13 +9,3 @@
   + format: Image format (default Jpeg); Bitmap, Gif, Jpeg, Png, Tiff
   + quality: Image Quality Percentage (default 85); 1-100
   + cache: Cache Image (default true); true/false
-
-```
-public class ImageController : King.Azure.Imaging.ImageApiController
-{
-    public ImageController()
-        : base("UseDevelopmentStorage=true;")
-    {
-    }
-}
-```
