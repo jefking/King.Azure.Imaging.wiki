@@ -1,4 +1,4 @@
-To get started quickly you can bootstrap the background tasks within your web site.
+To get started quickly you can bootstrap the background tasks within your web site using the Global.asax.
 
 ```
 public class MvcApplication : System.Web.HttpApplication
