@@ -26,4 +26,4 @@ public class WorkerRole : RoleEntryPoint
 }
 ```
 
-By using [King.Service](https://github.com/jefking/King.Service) you are quickly able to build up other data driven tasks you need to run, making it much cheaper for you.
+By using [King.Service](https://github.com/jefking/King.Service) you are quickly able to build up other data driven tasks you need to run, which makes it much less expensive.
