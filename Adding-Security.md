@@ -18,4 +18,4 @@ public override async Task<HttpResponseMessage> Post()
     return await base.Post();
 }
 ```
-## [Example](https://github.com/jefking/King.Azure.Imaging/blob/master/King.Azure.Imaging.Mvc/Controllers/api/SecureImageController.cs)
+### [Example](https://github.com/jefking/King.Azure.Imaging/blob/master/King.Azure.Imaging.Mvc/Controllers/api/SecureImageController.cs)
