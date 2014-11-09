@@ -9,3 +9,18 @@ To enable reliable scalability much of the processing is done on background thre
 
 ### [Global.asax](https://github.com/jefking/King.Azure.Imaging/wiki/Global.asax)
 You are able to forgo the Worker Role and run everything within your Web Site (or Web Role) if you are not ready to add more servers.
+
++ In the demo solution the web application loads the Azure Storage Emulator, if you are running this against Azure Storage please remove the following lines of code from Application_Start()
+```
+//Load storage emulator for Blob/Queue/Table storage
+var emulator = ConfigurationManager.AppSettings["AzureEmulator"];
+
+//This is only for testing, and can be removed when using Azure Storage
+using (var process = new Process())
+{
+    process.StartInfo = CreateProcessStartInfo(emulator, "start");
+    process.Start();
+
+    process.WaitForExit();
+}
+```
