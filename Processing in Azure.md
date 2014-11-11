@@ -3,7 +3,7 @@ The preferred way to process images in the background is to run the Image Task F
 ```
 public class WorkerRole : RoleEntryPoint
 {
-    private RoleTaskManager manager = new RoleTaskManager(new ImageTaskFactory("UseDevelopmentStorage=true;"));
+    RoleTaskManager manager = new RoleTaskManager(new ImageTaskFactory("UseDevelopmentStorage=true;"));
 
     public override void Run()
     {
