@@ -15,7 +15,14 @@ public class WorkerRole : RoleEntryPoint
 
     public override bool OnStart()
     {
-        return this.manager.OnStart();
+        var config = new TaskConfiguration
+        {
+            ConnectionString = "UseDevelopmentStorage=true;",
+            StorageElements = new StorageElements(), // Modify for different storage names
+            Versions = new Versions(), // Modify for custom sizing/formats
+        };
+
+        return this.manager.OnStart(config);
     }
 
     public override void OnStop()
