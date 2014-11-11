@@ -1,4 +1,4 @@
-### [ImageApiController](https://github.com/jefking/King.Azure.Imaging/blob/master/King.Azure.Imaging/ImageApiController.cs)
+### [Image API Controller](https://github.com/jefking/King.Azure.Imaging/blob/master/King.Azure.Imaging/ImageApiController.cs)
 + Post
   + Files
 + ~?file="file name"
