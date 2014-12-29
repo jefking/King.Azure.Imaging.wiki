@@ -3,10 +3,8 @@
   + Files
 + ~?file="file name"
   + file (Required): File Name
-+ ~?file=*&width=*&height=*&format=*&quality=*&cache=*
-  + file (Required): File Name
-  + width (Required): Image Width
-  + height: Image Height (default dynamic)
+  + width: Image Width
+  + height: Image Height
   + format: Image format (default Jpeg); Bitmap, Gif, Jpeg, Png, Tiff
   + quality: Image Quality Percentage (default 85); 1-100
   + cache: Cache Image (default true); true/false
