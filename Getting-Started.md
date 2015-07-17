@@ -1,5 +1,5 @@
 ### [Demo](https://github.com/jefking/King.Azure.Imaging/tree/master/King.Azure.Imaging.Mvc)
-Check out the demo MVC/Web API project to help you get started!
+Check out the demo MVC/Web API project to help you get started! Or [Live Demo](https://azureimaging.azurewebsites.net/)
 
 ### [WebAPI Controller](https://github.com/jefking/King.Azure.Imaging/wiki/WebAPI-Controller)
 The WebAPI Controller allows you to quickly and easily put up an image ingestion API which can be called from JavaScript or Web Forms; as well as calling and re-sizing images dynamically.
