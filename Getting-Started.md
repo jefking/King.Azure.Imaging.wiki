@@ -17,6 +17,6 @@ StorageAccount = Imaging Storage account; for BLOB/Queue/Table
 
 #### WebJob
 Add configuration to the Azure portal (or the King.Azure.Imaging.WebJob.exe.config)
-StorageAccount = Imaging Storage account; for BLOB/Queue/Table
-AzureWebJobsStorage = Tracks status of WebJobs
-AzureWebJobsDashboard = Reports the status of WebJobs
+**StorageAccount** = Imaging Storage account; for BLOB/Queue/Table
+**AzureWebJobsStorage** = Tracks status of WebJobs
+**AzureWebJobsDashboard** = Reports the status of WebJobs
