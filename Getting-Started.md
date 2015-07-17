@@ -1,3 +1,5 @@
+Start a WebAPI project, or MVC with WebAPI then follow these two steps!
+
 ### [NuGet](https://www.nuget.org/packages/King.Azure.Imaging)
 ```
 PM> Install-Package King.Azure.Imaging
@@ -10,7 +12,7 @@ Feel free to delete or change the API; files added are a starting point.
 WebJob is for the background processing of images.
 ![WebJob](https://raw.githubusercontent.com/jefking/King.Azure.Imaging/master/Diagrams/VS-WebJob.PNG)
 
-### Config
+### Configuration
 #### Web App
 Add configuration to the Azure portal (or the web.config)
 StorageAccount = Imaging Storage account; for BLOB/Queue/Table
