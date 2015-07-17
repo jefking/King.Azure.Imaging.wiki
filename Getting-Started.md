@@ -3,9 +3,11 @@
 PM> Install-Package King.Azure.Imaging
 ```
 #### Controllers
+Feel free to delete or change the API; files added are a starting point.
 ![Controllers](https://raw.githubusercontent.com/jefking/King.Azure.Imaging/master/Diagrams/VS-Controllers.PNG)
 
 #### WebJob
+WebJob is for the background processing of images.
 ![WebJob](https://raw.githubusercontent.com/jefking/King.Azure.Imaging/master/Diagrams/VS-WebJob.PNG)
 
 ### Config
