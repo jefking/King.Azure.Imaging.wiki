@@ -2,6 +2,13 @@
 ```
 PM> Install-Package King.Azure.Imaging
 ```
+## Controllers
+![Controllers](https://raw.githubusercontent.com/jefking/King.Azure.Imaging/master/Diagrams/VS-Controllers.png)
+
+## WebJob
+![WebJob](https://raw.githubusercontent.com/jefking/King.Azure.Imaging/master/Diagrams/VS-WebJob.png)
+
+
 
 ### Config
 #### Web App
