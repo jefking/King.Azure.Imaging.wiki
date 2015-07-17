@@ -14,11 +14,11 @@ WebJob is for the background processing of images.
 
 ### Configuration
 #### Web App
-Add configuration to the Azure portal (or the web.config)
+Add configuration to the Azure portal _(or the web.config)_
 * StorageAccount = Imaging Storage account; for BLOB/Queue/Table
 
 #### WebJob
-Add configuration to the Azure portal (or the King.Azure.Imaging.WebJob.exe.config)
+Add configuration to the Azure portal _(or the King.Azure.Imaging.WebJob.exe.config)_
 * **StorageAccount** = Imaging Storage account; for BLOB/Queue/Table
 * **AzureWebJobsStorage** = Tracks status of WebJobs
 * **AzureWebJobsDashboard** = Reports the status of WebJobs
