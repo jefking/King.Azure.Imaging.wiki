@@ -1,0 +1,1 @@
+Along with the imaging API, this application comes with a Data API for pulling the metadata about the images that are stored, so that you are able to do more in JS.
