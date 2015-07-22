@@ -13,10 +13,11 @@ This is added for the background processing of images.
 ![WebJob](https://raw.githubusercontent.com/jefking/King.Azure.Imaging/master/Diagrams/VS-WebJob.PNG)
 
 ### Configuration
+Add configuration to your Web App through the Azure Portal.
 ![Azure Portal](https://raw.githubusercontent.com/jefking/King.Azure.Imaging/master/Diagrams/AP-Config.PNG)
 #### Web App
 Add configuration to the Azure portal _(or the web.config)_
-* StorageAccount = Imaging Storage account; for BLOB/Queue/Table
+* **StorageAccount** = Imaging Storage account; for BLOB/Queue/Table
 
 #### WebJob
 Add configuration to the Azure portal _(or the King.Azure.Imaging.WebJob.exe.config)_
